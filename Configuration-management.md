@@ -4,7 +4,7 @@ SemanticEHR is Java Maven project.
 
 ### OpenEHR libraries
 
-The OpenEHR libraries used for archetype parsing (adl-parser and openehr-aom) cannot be found in official Maven repository and have to be manually installed to local Maven repository. The libraries are packaged to SemanticEHR project in **lib** directory.
+The OpenEHR libraries used for archetype parsing (adl-parser and openehr-aom) cannot be found in official Maven repository and have to be manually installed into local Maven repository. The libraries are packaged with SemanticEHR project in **lib** directory.
 
 ### Tomcat
 
@@ -22,7 +22,7 @@ Download from https://github.com/swagger-api/swagger-ui. Unpack and copy content
 
 To show Swagger UI start server and enter URL of server root into web browser. Enter URI of swagger.json into the search field - "**{swagger.api.basepath}/swagger.json**". 
 
-"swagger.api.basepath" is defined by init parameter in * web.xml**.
+"swagger.api.basepath" is defined by init parameter in **web.xml**.
 
 To load this file by default change url in swagger-ui index file - **dist/index.html**.
 
