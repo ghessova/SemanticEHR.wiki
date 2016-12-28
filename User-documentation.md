@@ -9,6 +9,8 @@ You should see the following sections:
 * login
 * documents
 
+Most methods require **authentication token**. To get one you must first "[log in](https://github.com/ghessova/SemanticEHR/wiki/User-documentation#logging-in)".
+
 ## Creating a new account
 
 Hm.
@@ -17,9 +19,13 @@ Hm.
 
 Go to section **login**, choose method **POST** for **/auth/login**. For filling the request body, click into the field **Example Value** on the right, and the example value will be copied into the body field. Then change values of username and password to valid authentication credentials. 
 
+After a successful logging in, an authentication token is returned in HTTP response. The token is valid for one session. Save this token and use it when testing other REST services.
+
 ## Uploading an archetype
 
 As a system administrator, when you want to add a new archetype, you must first download an _adl_ file from global archetype repository - http://www.openehr.org/ckm/.
 
 Then go to section **archetypes**, choose method **POST** for **/archetypes**. Upload the adl file using the displayed form.
+
+Don't forget to enter the authentication token.
 
