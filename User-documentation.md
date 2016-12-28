@@ -1,4 +1,4 @@
-The REST server can be tested via Swagger, a popular API framework. You can run local Swagger UI together with SemanticEHR on your workstation (see the Configuration Management page). 
+The REST server can be tested via Swagger, a popular API framework. You can run local Swagger UI together with SemanticEHR on your workstation (see the [Configuration Management](https://github.com/ghessova/SemanticEHR/wiki/Configuration-management#swagger-ui) page). 
 
 ## Creating a new account
 
