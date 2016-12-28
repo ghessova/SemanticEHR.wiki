@@ -8,7 +8,7 @@ The OpenEHR libraries used for archetype parsing (**adl-parser** and **openehr-a
 
 ### Tomcat
 
-The application container, Tomcat, is downloaded and installed automatically via Maven Tomcat plugin. To start the application run the Maven target "**tomcat7:run-war**". Part of build script is startup of this embedded Tomcat and the application deploying.
+The application container, Tomcat, is downloaded and installed automatically via Maven Tomcat plugin. To start the application run the Maven target "**tomcat7:run-war**". Part of build script is startup of this embedded Tomcat and deployment of the application.
 
 ## Database
 
