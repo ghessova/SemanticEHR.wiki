@@ -1,0 +1,1 @@
+The REST server can be tested via Swagger, a popular API framework.
