@@ -4,7 +4,7 @@ SemanticEHR is Java Maven project.
 
 ### OpenEHR libraries
 
-The OpenEHR libraries used for archetype parsing (adl-parser and openehr-aom) cannot be found in official Maven repository and have to be manually installed into local Maven repository. The libraries are packaged with SemanticEHR project in **lib** directory.
+The OpenEHR libraries used for archetype parsing (**adl-parser** and **openehr-aom**) cannot be found in official Maven repository and have to be manually installed into local Maven repository. The libraries are packaged with SemanticEHR project in **lib** directory.
 
 ### Tomcat
 
