@@ -2,6 +2,10 @@
 
 ## Database
 
+Database configuration can be found in configs/config.properties.
+
+MongoDB can be downloaded from https://www.mongodb.com/download-center#community.
+
 ## Swagger UI
 
 Download from https://github.com/swagger-api/swagger-ui. Unpack and copy content of dist directory to web server root.
