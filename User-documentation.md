@@ -25,7 +25,7 @@ After a successful logging in, an authentication token is returned in HTTP respo
 
 As a system administrator, when you want to add a new archetype, you must first download an _adl_ file from global archetype repository - http://www.openehr.org/ckm/.
 
-Then go to section **archetypes**, choose method **POST** for **/archetypes**. Upload the adl file using the displayed form.
+Then go to Swagger UI, section **archetypes**, choose method **POST** for **/archetypes**. Upload the adl file using the displayed form.
 
 Don't forget to enter the authentication token.
 
