@@ -1,6 +1,14 @@
-# REST server application
+SemanticEHR is a backend application represented by REST server.
 
-# Web application container
+## REST server application + swagger
 
-# Database
+Written in Java, using Jersey framework. Maven project.
+
+## Web application container
+
+Tomcat
+
+## Database
+
+Document database - MongoDB.
 
