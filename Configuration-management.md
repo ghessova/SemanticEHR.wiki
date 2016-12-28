@@ -18,7 +18,7 @@ MongoDB can be downloaded from https://www.mongodb.com/download-center#community
 
 ## Swagger UI
 
-Download from https://github.com/swagger-api/swagger-ui. Unpack and copy content of dist directory to web server root.
+Download from https://github.com/swagger-api/swagger-ui. Unpack and copy content of **dist** directory to web server root.
 
 To show Swagger UI start server and enter URL of server root into web browser. Enter URI of swagger.json into the search field - "**{swagger.api.basepath}/swagger.json**". 
 
