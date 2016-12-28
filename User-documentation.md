@@ -1,6 +1,6 @@
 The REST server can be tested via Swagger, a popular API framework. You can run local Swagger UI together with SemanticEHR on your workstation (see the [Configuration Management](https://github.com/ghessova/SemanticEHR/wiki/Configuration-management#swagger-ui) page). 
 
-To use Swagger UI on your local machine go to http://localhost:8080 in your web browser. Enter into search field URI http://localhost:8080/webapi/swagger.json.
+To use Swagger UI on your local machine go to http://localhost:8080 in your web browser. Then enter "http://localhost:8080/webapi/swagger.json" into the search field.
 
 You should see the following sections:
 
