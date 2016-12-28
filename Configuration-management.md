@@ -10,3 +10,5 @@ To show Swagger UI start server and enter URL of server root into web browser. E
 
 "swagger.api.basepath" is defined by init parameter in web.xml.
 
+To load this file by default change url in swagger-ui index file - dist/index.html.
+
