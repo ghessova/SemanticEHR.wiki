@@ -13,7 +13,7 @@ Most methods require **authentication token**. To get one you must first "[log i
 
 ## Creating a new account
 
-Hm.
+Currently only admin can create new user account. Admin must be added manually into database  
 
 ## Logging in
 
