@@ -2,7 +2,7 @@
 
 The project deals with openEHR archetypes, it is good to read a few words about them:
 
-http://www.openehr.org/releases/AM/latest/docs/ADL1.4/ADL1.4.html#_an_example
+http://www.openehr.org/releases/AM/latest/docs/ADL1.4/ADL1.4.html#_structure
 
 ## Jersey
 
