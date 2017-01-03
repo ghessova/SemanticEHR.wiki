@@ -19,6 +19,16 @@ Currently only admin can create new user account. Admin must be added manually i
 
 Go to section **login**, choose method **POST** for **/auth/login**. For filling the request body, click into the field **Example Value** on the right, and the example value will be copied into the body field. Then change values of username and password to valid authentication credentials. 
 
+There are two **sample users** in the database:
+
+common user:
+* username: user
+* password: user
+
+system administrator:
+* username: admin
+* password: admin
+
 After a successful logging in, an authentication token is returned in HTTP response. The token is valid for one session. **Save this token and use it when testing other REST services.**
 
 ## Uploading an archetype
