@@ -22,7 +22,7 @@ Download from https://github.com/swagger-api/swagger-ui. Unpack and copy content
 
 To show Swagger UI start server and enter URL of server root into web browser. Enter URI of swagger.json into the search field - "**{swagger.api.basepath}/swagger.json**". 
 
-"swagger.api.basepath" is defined by init parameter in **web.xml**.
+"swagger.api.basepath" is defined by init parameter in **web.xml**. For displaying the API publically make sure you have public IP address in "swagger.api.basepath".
 
 To load this file by default change url in swagger-ui index file - **dist/index.html**.
 
